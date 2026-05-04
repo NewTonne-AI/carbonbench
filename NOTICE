@@ -1,0 +1,32 @@
+CarbonBench
+Copyright (c) 2026 The CarbonBench Authors
+
+This product includes software licensed under the Apache License, Version 2.0
+(see LICENSE) and dataset artifacts licensed under the Creative Commons
+Attribution 4.0 International License (see LICENSE-DATA).
+
+---
+
+Source attribution
+
+The benchmark questions and gold answers are derived from publicly
+available Gold Standard Foundation project documents
+(https://www.goldstandard.org/). These documents remain © Gold Standard
+Foundation; the derived QA dataset is a transformative work distributed
+under CC BY 4.0.
+
+---
+
+Third-party software
+
+Evaluation scripts in `scripts/` may invoke the following third-party
+APIs and libraries (each retains its own license):
+
+  - Anthropic API (Claude family) — used for LLM-judge scoring
+  - OpenAI API (GPT-4o family) — used for baseline reader
+  - Google Gemini API — used for baseline reader
+  - HuggingFace `datasets` and `transformers` — Apache-2.0
+  - LangChain — MIT
+  - tiktoken — MIT
+
+API keys and account credentials are NOT included in this distribution.

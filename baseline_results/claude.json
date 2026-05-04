@@ -1,0 +1,168 @@
+{
+  "metadata": {
+    "model": "Claude Sonnet 4.6",
+    "model_id": "claude-sonnet-4-6",
+    "provider": "anthropic",
+    "timestamp": "20260407T141217Z",
+    "total_qa_pairs": 5,
+    "cost_usd": 0.0012,
+    "dry_run": true,
+    "task_filter": null,
+    "limit": 5
+  },
+  "aggregated": {
+    "overall": {
+      "count": 5,
+      "primary_score": 1.0,
+      "exact_match": 1.0,
+      "fuzzy_f1": 1.0,
+      "error_count": 0,
+      "llm_judge": 1.0,
+      "llm_judge_n": 5
+    },
+    "by_task": {
+      "T1": {
+        "count": 5,
+        "primary_score": 1.0,
+        "exact_match": 1.0,
+        "fuzzy_f1": 1.0,
+        "error_count": 0,
+        "llm_judge": 1.0,
+        "llm_judge_n": 5
+      }
+    },
+    "by_subtask": {},
+    "by_difficulty": {
+      "easy": {
+        "count": 3,
+        "primary_score": 1.0,
+        "exact_match": 1.0,
+        "fuzzy_f1": 1.0,
+        "error_count": 0
+      },
+      "medium": {
+        "count": 2,
+        "primary_score": 1.0,
+        "exact_match": 1.0,
+        "fuzzy_f1": 1.0,
+        "error_count": 0
+      }
+    },
+    "by_answer_type": {
+      "extractive": {
+        "count": 5,
+        "primary_score": 1.0,
+        "exact_match": 1.0,
+        "fuzzy_f1": 1.0,
+        "error_count": 0
+      }
+    },
+    "token_usage": {
+      "total_input_tokens": 80,
+      "total_output_tokens": 62,
+      "avg_latency_ms": 0.0
+    }
+  },
+  "per_qa_results": [
+    {
+      "id": "t1_key_GS7465_title",
+      "task": "T1",
+      "subtask": null,
+      "difficulty": "easy",
+      "answer_type": "extractive",
+      "question": "What is the project title of project GS7465?",
+      "gold_answer": "GS1729 Myanmar Stoves Campaign - Soneva in Myanmar - VPA No. 014 GSID: GS 7465",
+      "predicted_answer": "GS1729 Myanmar Stoves Campaign - Soneva in Myanmar - VPA No. 014 GSID: GS 7465",
+      "scores": {
+        "exact_match": 1.0,
+        "fuzzy_f1": 1.0,
+        "primary": 1.0,
+        "llm_judge": 1.0
+      },
+      "input_tokens": 16,
+      "output_tokens": 30,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": "t1_key_GS7465_project_developer",
+      "task": "T1",
+      "subtask": null,
+      "difficulty": "easy",
+      "answer_type": "extractive",
+      "question": "What is the project developer of project GS7465?",
+      "gold_answer": "Soneva Foundation",
+      "predicted_answer": "Soneva Foundation",
+      "scores": {
+        "exact_match": 1.0,
+        "fuzzy_f1": 1.0,
+        "primary": 1.0,
+        "llm_judge": 1.0
+      },
+      "input_tokens": 16,
+      "output_tokens": 4,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": "t1_key_GS7465_host_country",
+      "task": "T1",
+      "subtask": null,
+      "difficulty": "easy",
+      "answer_type": "extractive",
+      "question": "What is the host country of project GS7465?",
+      "gold_answer": "Republic of the Union of Myanmar",
+      "predicted_answer": "Republic of the Union of Myanmar",
+      "scores": {
+        "exact_match": 1.0,
+        "fuzzy_f1": 1.0,
+        "primary": 1.0,
+        "llm_judge": 1.0
+      },
+      "input_tokens": 16,
+      "output_tokens": 12,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": "t1_key_GS7465_product_requirements",
+      "task": "T1",
+      "subtask": null,
+      "difficulty": "medium",
+      "answer_type": "extractive",
+      "question": "What is the product requirements of project GS7465?",
+      "gold_answer": "GHG Emissions Reduction & Sequestration",
+      "predicted_answer": "GHG Emissions Reduction & Sequestration",
+      "scores": {
+        "exact_match": 1.0,
+        "fuzzy_f1": 1.0,
+        "primary": 1.0,
+        "llm_judge": 1.0
+      },
+      "input_tokens": 16,
+      "output_tokens": 10,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": "t1_key_GS7465_project_representative",
+      "task": "T1",
+      "subtask": null,
+      "difficulty": "medium",
+      "answer_type": "extractive",
+      "question": "What is the project representative of project GS7465?",
+      "gold_answer": "Mr. Arnfinn Oines",
+      "predicted_answer": "Mr. Arnfinn Oines",
+      "scores": {
+        "exact_match": 1.0,
+        "fuzzy_f1": 1.0,
+        "primary": 1.0,
+        "llm_judge": 1.0
+      },
+      "input_tokens": 16,
+      "output_tokens": 6,
+      "latency_ms": 0.0,
+      "error": null
+    }
+  ]
+}

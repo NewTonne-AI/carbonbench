@@ -1,0 +1,20 @@
+# CarbonBench evaluation runtime — Python 3.11+
+#
+# Standalone scripts (evaluate_v3, evaluate_baseline, judge_all_tasks,
+# score_t2, generate_*) only need the entries below. See
+# scripts/README.md for the backend-dependent ones.
+
+anthropic>=0.40.0
+openai>=1.50.0
+google-genai>=1.0.0
+python-dotenv>=1.0.0
+
+# Data handling + scoring
+numpy>=1.26.0
+pandas>=2.2.0
+
+# LLM-judge prompt rendering
+jinja2>=3.1.0
+
+# Concurrency for batch eval
+tqdm>=4.66.0

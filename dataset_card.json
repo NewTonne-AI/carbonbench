@@ -1,0 +1,68 @@
+{
+  "dataset_name": "CarbonBench",
+  "version": "1.0.0",
+  "description": "Event-centric benchmark for carbon credit document understanding (PDD/MR/VR/Issuance)",
+  "tasks": {
+    "T1": {
+      "name": "Field Extraction",
+      "count": 4835,
+      "description": "Extract specific field values from PDD documents"
+    },
+    "T2": {
+      "name": "Cross-Document Consistency",
+      "count": 792,
+      "subtasks": {
+        "T1": 4835,
+        "T2a": 51,
+        "T2b": 341,
+        "T2c": 44,
+        "T2d": 56,
+        "T2e": 300,
+        "T3": 1895
+      },
+      "description": "Reason across PDD, MR, VR, and Issuance documents"
+    },
+    "T3": {
+      "name": "Table Understanding",
+      "count": 1895,
+      "description": "Extract, filter, and aggregate from structured tables"
+    }
+  },
+  "statistics": {
+    "total_qa_pairs": 7522,
+    "split": {
+      "train": 5269,
+      "val": 1164,
+      "test": 1089
+    },
+    "projects": 400,
+    "by_difficulty": {
+      "easy": 2116,
+      "medium": 4715,
+      "hard": 691
+    },
+    "by_answer_type": {
+      "extractive": 3595,
+      "boolean": 1131,
+      "list": 478,
+      "numeric": 1837,
+      "reasoning": 481
+    }
+  },
+  "schema": {
+    "id": "str — unique QA identifier",
+    "task": "str — T1 | T2 | T3",
+    "subtask": "str? — T2a | T2b | T2c | T2d | T2e (T2 only)",
+    "difficulty": "str — easy | medium | hard",
+    "question": "str — natural language question",
+    "answer": "str — ground truth answer",
+    "answer_type": "str — extractive | boolean | list | numeric | reasoning",
+    "project_gs_id": "str — Gold Standard project ID",
+    "source_documents": "list[str] — document types needed to answer",
+    "source_section": "str — PDD section reference",
+    "source_table": "str — DB table with ground truth",
+    "source_field": "str — specific field name"
+  },
+  "license": "CC-BY-NC-SA-4.0",
+  "citation": "CarbonBench: An Event-Centric Benchmark for Carbon Credit Document Understanding"
+}

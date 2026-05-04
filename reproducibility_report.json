@@ -1,0 +1,580 @@
+{
+  "model": "runs/finetune-v3/weights/best.pt",
+  "n_projects": 30,
+  "n_errors": 0,
+  "avg_text_word_f1": 0.423,
+  "avg_table_count_ratio": 1.293,
+  "avg_extraction_time_s": 51.3,
+  "per_project": [
+    {
+      "gs_id": "GS1014",
+      "text": {
+        "gold_chars": 217338,
+        "native_chars": 242753,
+        "char_ratio": 1.1169376731174483,
+        "word_precision": 0.19,
+        "word_recall": 0.239,
+        "word_f1": 0.212
+      },
+      "tables": {
+        "gold_count": 109,
+        "native_count": 60,
+        "count_diff": -49,
+        "count_ratio": 0.5504587155963303
+      },
+      "native_time_s": 36.6,
+      "pages": 59
+    },
+    {
+      "gs_id": "GS1018",
+      "text": {
+        "gold_chars": 372409,
+        "native_chars": 337856,
+        "char_ratio": 0.9072176021524722,
+        "word_precision": 0.514,
+        "word_recall": 0.49,
+        "word_f1": 0.502
+      },
+      "tables": {
+        "gold_count": 117,
+        "native_count": 138,
+        "count_diff": 21,
+        "count_ratio": 1.1794871794871795
+      },
+      "native_time_s": 75.7,
+      "pages": 125
+    },
+    {
+      "gs_id": "GS1020",
+      "text": {
+        "gold_chars": 331409,
+        "native_chars": 398530,
+        "char_ratio": 1.2025322184973855,
+        "word_precision": 0.314,
+        "word_recall": 0.429,
+        "word_f1": 0.362
+      },
+      "tables": {
+        "gold_count": 177,
+        "native_count": 199,
+        "count_diff": 22,
+        "count_ratio": 1.1242937853107344
+      },
+      "native_time_s": 68.3,
+      "pages": 112
+    },
+    {
+      "gs_id": "GS10663",
+      "text": {
+        "gold_chars": 149816,
+        "native_chars": 156586,
+        "char_ratio": 1.0451887648849254,
+        "word_precision": 0.576,
+        "word_recall": 0.491,
+        "word_f1": 0.53
+      },
+      "tables": {
+        "gold_count": 62,
+        "native_count": 83,
+        "count_diff": 21,
+        "count_ratio": 1.3387096774193548
+      },
+      "native_time_s": 32.3,
+      "pages": 52
+    },
+    {
+      "gs_id": "GS10664",
+      "text": {
+        "gold_chars": 149828,
+        "native_chars": 156799,
+        "char_ratio": 1.0465266839309075,
+        "word_precision": 0.575,
+        "word_recall": 0.491,
+        "word_f1": 0.53
+      },
+      "tables": {
+        "gold_count": 62,
+        "native_count": 83,
+        "count_diff": 21,
+        "count_ratio": 1.3387096774193548
+      },
+      "native_time_s": 32.4,
+      "pages": 52
+    },
+    {
+      "gs_id": "GS10665",
+      "text": {
+        "gold_chars": 173875,
+        "native_chars": 152216,
+        "char_ratio": 0.8754335010783609,
+        "word_precision": 0.677,
+        "word_recall": 0.519,
+        "word_f1": 0.587
+      },
+      "tables": {
+        "gold_count": 67,
+        "native_count": 78,
+        "count_diff": 11,
+        "count_ratio": 1.164179104477612
+      },
+      "native_time_s": 29.1,
+      "pages": 48
+    },
+    {
+      "gs_id": "GS10712",
+      "text": {
+        "gold_chars": 272113,
+        "native_chars": 288156,
+        "char_ratio": 1.0589571244299243,
+        "word_precision": 0.553,
+        "word_recall": 0.556,
+        "word_f1": 0.554
+      },
+      "tables": {
+        "gold_count": 90,
+        "native_count": 137,
+        "count_diff": 47,
+        "count_ratio": 1.5222222222222221
+      },
+      "native_time_s": 57.4,
+      "pages": 101
+    },
+    {
+      "gs_id": "GS10782",
+      "text": {
+        "gold_chars": 271002,
+        "native_chars": 172131,
+        "char_ratio": 0.6351650541324418,
+        "word_precision": 0.583,
+        "word_recall": 0.386,
+        "word_f1": 0.464
+      },
+      "tables": {
+        "gold_count": 132,
+        "native_count": 147,
+        "count_diff": 15,
+        "count_ratio": 1.1136363636363635
+      },
+      "native_time_s": 81.2,
+      "pages": 96
+    },
+    {
+      "gs_id": "GS10799",
+      "text": {
+        "gold_chars": 173430,
+        "native_chars": 198194,
+        "char_ratio": 1.142789598108747,
+        "word_precision": 0.412,
+        "word_recall": 0.467,
+        "word_f1": 0.438
+      },
+      "tables": {
+        "gold_count": 73,
+        "native_count": 103,
+        "count_diff": 30,
+        "count_ratio": 1.4109589041095891
+      },
+      "native_time_s": 40.8,
+      "pages": 67
+    },
+    {
+      "gs_id": "GS10800",
+      "text": {
+        "gold_chars": 171176,
+        "native_chars": 198194,
+        "char_ratio": 1.1578375473197178,
+        "word_precision": 0.404,
+        "word_recall": 0.463,
+        "word_f1": 0.431
+      },
+      "tables": {
+        "gold_count": 73,
+        "native_count": 103,
+        "count_diff": 30,
+        "count_ratio": 1.4109589041095891
+      },
+      "native_time_s": 40.5,
+      "pages": 67
+    },
+    {
+      "gs_id": "GS10801",
+      "text": {
+        "gold_chars": 173430,
+        "native_chars": 198194,
+        "char_ratio": 1.142789598108747,
+        "word_precision": 0.412,
+        "word_recall": 0.467,
+        "word_f1": 0.438
+      },
+      "tables": {
+        "gold_count": 73,
+        "native_count": 103,
+        "count_diff": 30,
+        "count_ratio": 1.4109589041095891
+      },
+      "native_time_s": 39.5,
+      "pages": 67
+    },
+    {
+      "gs_id": "GS10802",
+      "text": {
+        "gold_chars": 173430,
+        "native_chars": 198194,
+        "char_ratio": 1.142789598108747,
+        "word_precision": 0.412,
+        "word_recall": 0.467,
+        "word_f1": 0.438
+      },
+      "tables": {
+        "gold_count": 73,
+        "native_count": 103,
+        "count_diff": 30,
+        "count_ratio": 1.4109589041095891
+      },
+      "native_time_s": 39.4,
+      "pages": 67
+    },
+    {
+      "gs_id": "GS10803",
+      "text": {
+        "gold_chars": 173430,
+        "native_chars": 198194,
+        "char_ratio": 1.142789598108747,
+        "word_precision": 0.412,
+        "word_recall": 0.467,
+        "word_f1": 0.438
+      },
+      "tables": {
+        "gold_count": 73,
+        "native_count": 103,
+        "count_diff": 30,
+        "count_ratio": 1.4109589041095891
+      },
+      "native_time_s": 40.0,
+      "pages": 67
+    },
+    {
+      "gs_id": "GS1091",
+      "text": {
+        "gold_chars": 268234,
+        "native_chars": 254293,
+        "char_ratio": 0.948026722935944,
+        "word_precision": 0.204,
+        "word_recall": 0.262,
+        "word_f1": 0.229
+      },
+      "tables": {
+        "gold_count": 103,
+        "native_count": 84,
+        "count_diff": -19,
+        "count_ratio": 0.8155339805825242
+      },
+      "native_time_s": 53.1,
+      "pages": 89
+    },
+    {
+      "gs_id": "GS10987",
+      "text": {
+        "gold_chars": 211803,
+        "native_chars": 231770,
+        "char_ratio": 1.0942715636700142,
+        "word_precision": 0.378,
+        "word_recall": 0.416,
+        "word_f1": 0.396
+      },
+      "tables": {
+        "gold_count": 93,
+        "native_count": 133,
+        "count_diff": 40,
+        "count_ratio": 1.4301075268817205
+      },
+      "native_time_s": 50.0,
+      "pages": 87
+    },
+    {
+      "gs_id": "GS11010",
+      "text": {
+        "gold_chars": 147945,
+        "native_chars": 187245,
+        "char_ratio": 1.2656392578323026,
+        "word_precision": 0.351,
+        "word_recall": 0.466,
+        "word_f1": 0.4
+      },
+      "tables": {
+        "gold_count": 70,
+        "native_count": 112,
+        "count_diff": 42,
+        "count_ratio": 1.6
+      },
+      "native_time_s": 43.2,
+      "pages": 72
+    },
+    {
+      "gs_id": "GS11011",
+      "text": {
+        "gold_chars": 170159,
+        "native_chars": 187245,
+        "char_ratio": 1.1004119676302753,
+        "word_precision": 0.375,
+        "word_recall": 0.45,
+        "word_f1": 0.409
+      },
+      "tables": {
+        "gold_count": 79,
+        "native_count": 112,
+        "count_diff": 33,
+        "count_ratio": 1.4177215189873418
+      },
+      "native_time_s": 41.6,
+      "pages": 72
+    },
+    {
+      "gs_id": "GS1109",
+      "text": {
+        "gold_chars": 225210,
+        "native_chars": 260964,
+        "char_ratio": 1.1587584920740641,
+        "word_precision": 0.157,
+        "word_recall": 0.235,
+        "word_f1": 0.188
+      },
+      "tables": {
+        "gold_count": 103,
+        "native_count": 67,
+        "count_diff": -36,
+        "count_ratio": 0.6504854368932039
+      },
+      "native_time_s": 50.1,
+      "pages": 83
+    },
+    {
+      "gs_id": "GS11169",
+      "text": {
+        "gold_chars": 438108,
+        "native_chars": 506251,
+        "char_ratio": 1.1555392734211656,
+        "word_precision": 0.359,
+        "word_recall": 0.421,
+        "word_f1": 0.388
+      },
+      "tables": {
+        "gold_count": 185,
+        "native_count": 247,
+        "count_diff": 62,
+        "count_ratio": 1.335135135135135
+      },
+      "native_time_s": 113.5,
+      "pages": 194
+    },
+    {
+      "gs_id": "GS11179",
+      "text": {
+        "gold_chars": 212152,
+        "native_chars": 243614,
+        "char_ratio": 1.1482993325540178,
+        "word_precision": 0.408,
+        "word_recall": 0.495,
+        "word_f1": 0.447
+      },
+      "tables": {
+        "gold_count": 84,
+        "native_count": 123,
+        "count_diff": 39,
+        "count_ratio": 1.4642857142857142
+      },
+      "native_time_s": 46.6,
+      "pages": 81
+    },
+    {
+      "gs_id": "GS11180",
+      "text": {
+        "gold_chars": 212152,
+        "native_chars": 243614,
+        "char_ratio": 1.1482993325540178,
+        "word_precision": 0.408,
+        "word_recall": 0.495,
+        "word_f1": 0.447
+      },
+      "tables": {
+        "gold_count": 84,
+        "native_count": 123,
+        "count_diff": 39,
+        "count_ratio": 1.4642857142857142
+      },
+      "native_time_s": 46.5,
+      "pages": 81
+    },
+    {
+      "gs_id": "GS11181",
+      "text": {
+        "gold_chars": 212152,
+        "native_chars": 243614,
+        "char_ratio": 1.1482993325540178,
+        "word_precision": 0.408,
+        "word_recall": 0.495,
+        "word_f1": 0.447
+      },
+      "tables": {
+        "gold_count": 84,
+        "native_count": 123,
+        "count_diff": 39,
+        "count_ratio": 1.4642857142857142
+      },
+      "native_time_s": 46.5,
+      "pages": 81
+    },
+    {
+      "gs_id": "GS11182",
+      "text": {
+        "gold_chars": 212113,
+        "native_chars": 243614,
+        "char_ratio": 1.1485104637622399,
+        "word_precision": 0.408,
+        "word_recall": 0.495,
+        "word_f1": 0.447
+      },
+      "tables": {
+        "gold_count": 84,
+        "native_count": 123,
+        "count_diff": 39,
+        "count_ratio": 1.4642857142857142
+      },
+      "native_time_s": 45.9,
+      "pages": 81
+    },
+    {
+      "gs_id": "GS11188",
+      "text": {
+        "gold_chars": 146592,
+        "native_chars": 154053,
+        "char_ratio": 1.0508963654223968,
+        "word_precision": 0.464,
+        "word_recall": 0.471,
+        "word_f1": 0.468
+      },
+      "tables": {
+        "gold_count": 53,
+        "native_count": 86,
+        "count_diff": 33,
+        "count_ratio": 1.6226415094339623
+      },
+      "native_time_s": 36.6,
+      "pages": 65
+    },
+    {
+      "gs_id": "GS11207",
+      "text": {
+        "gold_chars": 318834,
+        "native_chars": 425047,
+        "char_ratio": 1.3331294654898787,
+        "word_precision": 0.369,
+        "word_recall": 0.513,
+        "word_f1": 0.429
+      },
+      "tables": {
+        "gold_count": 92,
+        "native_count": 149,
+        "count_diff": 57,
+        "count_ratio": 1.6195652173913044
+      },
+      "native_time_s": 60.2,
+      "pages": 102
+    },
+    {
+      "gs_id": "GS11209",
+      "text": {
+        "gold_chars": 159763,
+        "native_chars": 149396,
+        "char_ratio": 0.9351101318828515,
+        "word_precision": 0.573,
+        "word_recall": 0.533,
+        "word_f1": 0.552
+      },
+      "tables": {
+        "gold_count": 65,
+        "native_count": 100,
+        "count_diff": 35,
+        "count_ratio": 1.5384615384615385
+      },
+      "native_time_s": 39.8,
+      "pages": 69
+    },
+    {
+      "gs_id": "GS1138",
+      "text": {
+        "gold_chars": 343200,
+        "native_chars": 271397,
+        "char_ratio": 0.7907837995337995,
+        "word_precision": 0.526,
+        "word_recall": 0.394,
+        "word_f1": 0.45
+      },
+      "tables": {
+        "gold_count": 122,
+        "native_count": 147,
+        "count_diff": 25,
+        "count_ratio": 1.2049180327868851
+      },
+      "native_time_s": 64.3,
+      "pages": 107
+    },
+    {
+      "gs_id": "GS11557",
+      "text": {
+        "gold_chars": 429971,
+        "native_chars": 272361,
+        "char_ratio": 0.6334403948173248,
+        "word_precision": 0.356,
+        "word_recall": 0.283,
+        "word_f1": 0.315
+      },
+      "tables": {
+        "gold_count": 140,
+        "native_count": 133,
+        "count_diff": -7,
+        "count_ratio": 0.95
+      },
+      "native_time_s": 64.9,
+      "pages": 118
+    },
+    {
+      "gs_id": "GS11693",
+      "text": {
+        "gold_chars": 226861,
+        "native_chars": 212824,
+        "char_ratio": 0.9381251074446467,
+        "word_precision": 0.281,
+        "word_recall": 0.261,
+        "word_f1": 0.271
+      },
+      "tables": {
+        "gold_count": 96,
+        "native_count": 83,
+        "count_diff": -13,
+        "count_ratio": 0.8645833333333334
+      },
+      "native_time_s": 50.6,
+      "pages": 91
+    },
+    {
+      "gs_id": "GS11694",
+      "text": {
+        "gold_chars": 316177,
+        "native_chars": 283821,
+        "char_ratio": 0.8976649155378158,
+        "word_precision": 0.495,
+        "word_recall": 0.478,
+        "word_f1": 0.487
+      },
+      "tables": {
+        "gold_count": 101,
+        "native_count": 152,
+        "count_diff": 51,
+        "count_ratio": 1.504950495049505
+      },
+      "native_time_s": 71.6,
+      "pages": 121
+    }
+  ]
+}
