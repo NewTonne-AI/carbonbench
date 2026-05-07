@@ -63,6 +63,6 @@
     "source_table": "str — DB table with ground truth",
     "source_field": "str — specific field name"
   },
-  "license": "CC-BY-NC-SA-4.0",
+  "license": "CC-BY-4.0",
   "citation": "CarbonBench: An Event-Centric Benchmark for Carbon Credit Document Understanding"
 }
